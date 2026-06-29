@@ -23,6 +23,22 @@ This analysis seeks to answer the following questions
 •	Most contributing factor?
 
 
+Dataset
+
+| Source | Training Dataset | | Tool | Microsoft Excel | | Visualization | Power BI | | Data Cleaning | Power Query |
+
+
+Tools Used
+
+•	Power Bi
+
+•	Power Query
+
+•	DAX
+
+•	Microsoft Excel
+
+
 ## Visualization and Analysis
 ![](https://github.com/Victoria-OS/NYC-Collision/blob/main/nyc%20total.PNG)
 
